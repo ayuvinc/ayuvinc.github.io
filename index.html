@@ -101,7 +101,9 @@ a{color:inherit;text-decoration:none;}
 nav{position:sticky;top:0;z-index:100;backdrop-filter:blur(12px);background:rgba(244,242,236,0.72);border-bottom:1px solid transparent;transition:all .3s;}
 nav.scrolled{background:rgba(244,242,236,0.94);border-bottom-color:var(--line);}
 .nav-in{max-width:1160px;margin:0 auto;height:68px;display:flex;align-items:center;justify-content:space-between;padding:0 32px;}
-.logo{display:flex;align-items:baseline;gap:9px;}
+.logo{display:flex;align-items:center;gap:10px;}
+.logo .lw{display:flex;align-items:baseline;gap:9px;}
+.logo .seal{width:30px;height:30px;flex:none;display:block;}
 .logo .en{font-family:var(--sans);font-size:23px;letter-spacing:0.04em;}
 .logo .dv{font-family:var(--dv);font-size:18px;color:var(--ink-3);}
 .nav-links{display:flex;align-items:center;gap:30px;}
@@ -273,13 +275,17 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:72px 0 38px;marg
 .foot-btn{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:14px;font-weight:500;color:var(--ink);background:#fff;padding:13px 24px;border-radius:30px;transition:all .2s;}
 .foot-btn:hover{background:oklch(85% 0.06 195);transform:translateY(-2px);}
 .foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12px;color:rgba(255,255,255,.42);}
+.fb-copy{display:inline-flex;align-items:center;gap:8px;}
+.fb-copy .seal-xs{width:18px;height:18px;flex:none;display:block;}
+.fb-copy b{font-family:var(--sans);font-weight:500;color:rgba(255,255,255,.72);letter-spacing:.02em;}
 @media(max-width:760px){.foot-top{grid-template-columns:1fr;gap:30px;}}
 </style>
 </head>
 <body>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="ayuvinc-seal" viewBox="0 0 100 100"><mask id="ayuvinc-carve"><rect width="100" height="100" fill="white"></rect><path d="M50,83 L47.7,82.9 L45.4,82.7 L43.1,82.3 L40.9,81.7 L38.7,81 L36.6,80.1 L34.5,79.1 L32.5,78 L30.6,76.7 L28.8,75.3 L27.1,73.7 L25.5,72.1 L24,70.3 L22.6,68.5 L21.4,66.5 L20.3,64.5 L19.4,62.4 L18.6,60.2 L18,58 L17.5,55.7 L17.2,53.4 L17,51.2 L17,48.8 L17.2,46.6 L17.5,44.3 L18,42 L18.6,39.8 L19.4,37.6 L20.3,35.5 L21.4,33.5 L22.6,31.5 L24,29.7 L25.5,27.9 L27.1,26.3 L28.8,24.7 L30.6,23.3 L32.5,22 L34.5,20.9 L36.6,19.9 L38.7,19 L40.9,18.3 L43.1,17.7 L45.4,17.3 L47.7,17.1 L50,17 L52.3,17.1 L54.6,17.3 L56.9,17.7 L59.1,18.3 L61.3,19 L63.4,19.9 L65.5,20.9 L67.5,22 L69.4,23.3 L71.2,24.7 L72.9,26.3 L74.5,27.9 L76,29.7 L77.4,31.5 L78.6,33.5 L79.7,35.5 L80.6,37.6 L81.4,39.8 L82,42 L82.5,44.3 L82.8,46.6 L83,48.8 L83,51.2 L82.8,53.4 L82.5,55.7 L82,58 L81.4,60.2 L80.6,62.4 L79.7,64.5 L78.6,66.5 L77.4,68.5 L76,70.3 L74.5,72.1 L72.9,73.7 L71.2,75.3 L69.4,76.7 L67.5,78 L65.5,79.1 L63.4,80.1 L61.2,80.8 L59,81.3 L56.7,81.6 L54.5,81.7 L52.2,81.6 L50,81.2 L47.9,80.7 L45.8,80 L43.8,79.1 L42,78 L40.2,76.8 L38.6,75.5 L37.2,74.1 L35.9,72.6 L34.7,71.1 L33.6,69.5 L32.7,67.9 L32,66.2 L31.3,64.6 L30.7,63 L30.3,61.4 L29.9,59.8 L29.6,58.2 L29.4,56.7 L29.2,55.2 L29.1,53.7 L29,52.2 L29,50.7" fill="none" stroke="black" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"></path></mask><circle cx="50" cy="50" r="44" fill="#1d9999" mask="url(#ayuvinc-carve)"></circle></symbol></svg>
 <nav id="nav"><div class="nav-in">
-  <a class="logo" href="#top"><span class="en">Dhara</span><span class="dv">धारा</span></a>
+  <a class="logo" href="#top"><svg class="seal" aria-hidden="true"><use href="#ayuvinc-seal"></use></svg><span class="lw"><span class="en">Dhara</span><span class="dv">धारा</span></span></a>
   <div class="nav-links">
     <a href="#problem">The gap</a>
     <a href="#approach">Approach</a>
@@ -451,7 +457,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:72px 0 38px;marg
     <div class="foot-col"><h4>Company</h4><a href="#team">Team</a><a href="mailto:aditya@ayuvinc.com">Contact</a><a href="mailto:aditya@ayuvinc.com?subject=Dhara%20%E2%80%94%20partnership">Partners &amp; institutions</a><a href="https://www.ayuvinc.com" target="_blank">AyuVinc</a></div>
   </div>
   <div class="foot-bottom">
-    <span>© 2026 AyuVinc Healthcare Systems Private Limited · Dhara is a product of AyuVinc.</span>
+    <span class="fb-copy"><svg class="seal-xs" aria-hidden="true"><use href="#ayuvinc-seal"></use></svg><b>AyuVinc</b>&nbsp;· © 2026 AyuVinc Healthcare Systems Private Limited · Dhara is a product of AyuVinc.</span>
     <span>aditya@ayuvinc.com · +91 95999 63641</span>
   </div>
 </div></footer>
