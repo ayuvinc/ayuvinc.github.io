@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Information Security Statement · AyuVinc</title>
+<meta name="description" content="How AyuVinc protects data and systems, and how to report a security concern.">
+<link rel="canonical" href="https://www.ayuvinc.com/legal/security/">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&family=DM+Mono&family=Cormorant+Garamond:ital,wght@0,300;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#090d18;--paper:#f5f4f0;--card:#fbfaf7;--warm:#8c8781;--teal:#1f9e9a;--tealdk:#11706d;--ink:#1a2030;--rule:#e2ded6}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.7 'DM Sans',system-ui,sans-serif}
+a{color:var(--tealdk);text-underline-offset:3px}
+.bar{position:sticky;top:0;z-index:5;background:rgba(245,244,240,.92);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--rule)}
+.bar .in{max-width:1180px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--navy);text-decoration:none;font:300 20px 'Space Grotesk';letter-spacing:.01em}
+.logo svg{width:28px;height:28px}
+.bar nav{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap}
+.bar nav a{font:400 13.5px 'Space Grotesk';color:var(--ink);text-decoration:none;opacity:.72}
+.bar nav a[aria-current]{opacity:1;color:var(--tealdk)}
+.hero{background:var(--navy);color:var(--paper);position:relative;overflow:hidden}
+.hero .in{max-width:1180px;margin:0 auto;padding:72px 24px 56px;position:relative}
+.hero .ring{position:absolute;right:-160px;top:-120px;width:520px;height:520px;border-radius:50%;border:26px solid rgba(31,158,154,.10)}
+.kick{font:400 12px 'DM Mono';letter-spacing:.2em;text-transform:uppercase;color:var(--teal)}
+h1{font:300 clamp(40px,6vw,72px)/1.02 'Cormorant Garamond';margin:14px 0 18px;letter-spacing:-.005em}
+h1 em{font-style:italic;color:#cfe8e6}
+.meta{font:400 14px 'Space Grotesk';color:rgba(245,244,240,.78);display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;border:1px solid rgba(245,244,240,.35);color:var(--paper);text-decoration:none;font:500 13.5px 'Space Grotesk'}
+.btn:hover{background:rgba(245,244,240,.08)}
+.wrap{max-width:1180px;margin:0 auto;padding:48px 24px 80px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:56px}
+.toc{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 110px);overflow:auto;font-size:13.5px}
+.toc .th{font:400 11px 'DM Mono';letter-spacing:.18em;text-transform:uppercase;color:var(--tealdk);margin-bottom:10px}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc a{display:flex;gap:10px;padding:4px 0;color:var(--ink);text-decoration:none;opacity:.78}
+.toc a:hover{opacity:1}
+.toc .tn{font-family:'DM Mono';color:var(--teal);min-width:20px;text-align:right}
+article{max-width:760px}
+h2{font:500 26px/1.3 'Space Grotesk';color:var(--navy);margin:44px 0 14px;padding-top:20px;border-top:1px solid var(--rule);display:flex;gap:14px;align-items:baseline;scroll-margin-top:84px}
+h2:first-child{margin-top:0}
+h2 .n{font:400 14px 'DM Mono';color:var(--teal);min-width:26px}
+p{margin:0 0 12px}
+p.cl{padding-left:48px;text-indent:-48px}
+p.cl .cn{display:inline-block;width:48px;text-indent:0;font:400 13px 'DM Mono';color:var(--tealdk)}
+p.it{padding-left:80px;text-indent:-32px}
+p.it .in{display:inline-block;width:32px;text-indent:0;color:var(--warm)}
+strong{font-weight:600;color:var(--navy)}
+.tw{overflow-x:auto;margin:16px 0 24px;border:1px solid var(--rule);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px;line-height:1.55}
+th{font:500 13px 'Space Grotesk';text-align:left;background:var(--navy);color:var(--paper);padding:11px 14px}
+td{padding:11px 14px;vertical-align:top;border-top:1px solid var(--rule)}
+.end{margin-top:48px;padding:20px 24px;border-left:4px solid var(--teal);background:var(--card);font-size:14px;border-radius:0 10px 10px 0}
+footer{background:var(--navy);color:rgba(245,244,240,.7);font-size:13.5px}
+footer .in{max-width:1180px;margin:0 auto;padding:36px 24px;display:flex;gap:28px;flex-wrap:wrap;justify-content:space-between}
+footer a{color:var(--paper);text-decoration:none;margin-right:18px}
+.cards{max-width:1180px;margin:0 auto;padding:48px 24px 88px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.card h3{font:500 20px 'Space Grotesk';margin:0;color:var(--navy)}
+.card p{color:#4a5060;font-size:14.5px;flex:1}
+.card .links{display:flex;gap:16px;font:500 13.5px 'Space Grotesk'}
+@media (max-width:900px){.wrap{grid-template-columns:minmax(0,1fr);gap:24px}.toc{position:static;max-height:none;border:1px solid var(--rule);border-radius:10px;padding:16px;background:var(--card)}.bar nav{display:none}p.cl{padding-left:40px;text-indent:-40px}p.cl .cn{width:40px}p.it{padding-left:60px;text-indent:-26px}p.it .in{width:26px}}
+@media print{.bar,.toc,footer,.btn{display:none}.hero{background:none;color:var(--ink)}.wrap{display:block}}
+</style></head><body><header class="bar"><div class="in"><a class="logo" href="/"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><mask id="carve"><rect width="100" height="100" fill="white"></rect><path d="M50,83 L47.7,82.9 L45.4,82.7 L43.1,82.3 L40.9,81.7 L38.7,81 L36.6,80.1 L34.5,79.1 L32.5,78 L30.6,76.7 L28.8,75.3 L27.1,73.7 L25.5,72.1 L24,70.3 L22.6,68.5 L21.4,66.5 L20.3,64.5 L19.4,62.4 L18.6,60.2 L18,58 L17.5,55.7 L17.2,53.4 L17,51.2 L17,48.8 L17.2,46.6 L17.5,44.3 L18,42 L18.6,39.8 L19.4,37.6 L20.3,35.5 L21.4,33.5 L22.6,31.5 L24,29.7 L25.5,27.9 L27.1,26.3 L28.8,24.7 L30.6,23.3 L32.5,22 L34.5,20.9 L36.6,19.9 L38.7,19 L40.9,18.3 L43.1,17.7 L45.4,17.3 L47.7,17.1 L50,17 L52.3,17.1 L54.6,17.3 L56.9,17.7 L59.1,18.3 L61.3,19 L63.4,19.9 L65.5,20.9 L67.5,22 L69.4,23.3 L71.2,24.7 L72.9,26.3 L74.5,27.9 L76,29.7 L77.4,31.5 L78.6,33.5 L79.7,35.5 L80.6,37.6 L81.4,39.8 L82,42 L82.5,44.3 L82.8,46.6 L83,48.8 L83,51.2 L82.8,53.4 L82.5,55.7 L82,58 L81.4,60.2 L80.6,62.4 L79.7,64.5 L78.6,66.5 L77.4,68.5 L76,70.3 L74.5,72.1 L72.9,73.7 L71.2,75.3 L69.4,76.7 L67.5,78 L65.5,79.1 L63.4,80.1 L61.2,80.8 L59,81.3 L56.7,81.6 L54.5,81.7 L52.2,81.6 L50,81.2 L47.9,80.7 L45.8,80 L43.8,79.1 L42,78 L40.2,76.8 L38.6,75.5 L37.2,74.1 L35.9,72.6 L34.7,71.1 L33.6,69.5 L32.7,67.9 L32,66.2 L31.3,64.6 L30.7,63 L30.3,61.4 L29.9,59.8 L29.6,58.2 L29.4,56.7 L29.2,55.2 L29.1,53.7 L29,52.2 L29,50.7" fill="none" stroke="black" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"></path></mask></defs><circle cx="50" cy="50" r="44" fill="#1d9999" mask="url(#carve)"></circle></svg>AyuVinc</a><nav aria-label="Legal"><a href="/legal/privacy/">Privacy Policy</a><a href="/legal/terms/">Terms and Conditions</a><a href="/legal/security/" aria-current="page">Information Security</a><a href="/legal/disclaimers/">Disclaimers</a></nav></div></header><section class="hero"><div class="ring"></div><div class="in"><div class="kick">AyuVinc · Legal</div><h1>Information <em>Security Statement</em></h1><div class="meta"><span>Version 1.0</span><span>Effective 14 January 2027</span><a class="btn" href="/legal/pdf/AyuVinc-Information-Security-Statement-v1.0.pdf" download>Download PDF ↓</a></div></div></section><div class="wrap"><nav class="toc" aria-label="Contents"><div class="th">Contents</div><ol><li><a href="#purpose"><span class="tn">1</span><span>Purpose</span></a></li><li><a href="#governance"><span class="tn">2</span><span>Governance</span></a></li><li><a href="#hosting-and-data-location"><span class="tn">3</span><span>Hosting and Data Location</span></a></li><li><a href="#encryption"><span class="tn">4</span><span>Encryption</span></a></li><li><a href="#access-control"><span class="tn">5</span><span>Access Control</span></a></li><li><a href="#audit-and-monitoring"><span class="tn">6</span><span>Audit and Monitoring</span></a></li><li><a href="#application-security"><span class="tn">7</span><span>Application Security</span></a></li><li><a href="#resilience"><span class="tn">8</span><span>Resilience</span></a></li><li><a href="#service-providers"><span class="tn">9</span><span>Service Providers</span></a></li><li><a href="#incident-response"><span class="tn">10</span><span>Incident Response</span></a></li><li><a href="#responsible-disclosure"><span class="tn">11</span><span>Responsible Disclosure</span></a></li><li><a href="#limitation"><span class="tn">12</span><span>Limitation</span></a></li><li><a href="#amendment"><span class="tn">13</span><span>Amendment</span></a></li><li><a href="#contact"><span class="tn">14</span><span>Contact</span></a></li></ol></nav><article><h2 id="purpose"><span class="n">1</span>Purpose</h2>
+<p class="cl"><span class="cn">1.1</span>This Statement describes the measures adopted by AyuVinc Healthcare Systems Private Limited (&quot;<strong>AyuVinc</strong>&quot;) to protect the confidentiality, integrity and availability of personal data and of the systems that support Dhara. It should be read together with the Privacy Policy.</p>
+<p class="cl"><span class="cn">1.2</span>AyuVinc implements reasonable security practices and procedures within the meaning of Section 43A of the Information Technology Act, 2000 and the Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011, and the safeguards required by the Digital Personal Data Protection Act, 2023 and the Digital Personal Data Protection Rules, 2025 as they come into force.</p>
+<h2 id="governance"><span class="n">2</span>Governance</h2>
+<p class="cl"><span class="cn">2.1</span>Information security is overseen by AyuVinc&#39;s management. Roles and responsibilities for security, incident response and data protection are assigned and documented.</p>
+<p class="cl"><span class="cn">2.2</span>AyuVinc maintains documented security policies and procedures, which are reviewed periodically and whenever there is a material change to Dhara or to applicable law.</p>
+<p class="cl"><span class="cn">2.3</span>All AyuVinc personnel are bound by confidentiality obligations, are given access only as required by their role, and receive training on the handling of personal data.</p>
+<h2 id="hosting-and-data-location"><span class="n">3</span>Hosting and Data Location</h2>
+<p class="cl"><span class="cn">3.1</span>Dhara is hosted on Amazon Web Services infrastructure in the Mumbai region of India. Personal data, including backups, is stored in India. Service providers that process personal data are described in the Privacy Policy.</p>
+<p class="cl"><span class="cn">3.2</span>Production, testing and development environments are separated. Personal data of patients is not used in testing or development environments.</p>
+<h2 id="encryption"><span class="n">4</span>Encryption</h2>
+<p class="cl"><span class="cn">4.1</span>Personal data is encrypted in transit using current versions of Transport Layer Security, and at rest using industry-standard encryption.</p>
+<p class="cl"><span class="cn">4.2</span>The copy of a patient&#39;s record held on the patient&#39;s device is encrypted and protected by the device&#39;s secure storage.</p>
+<p class="cl"><span class="cn">4.3</span>Identifiers are masked wherever the full value is not required for the task in hand.</p>
+<h2 id="access-control"><span class="n">5</span>Access Control</h2>
+<p class="cl"><span class="cn">5.1</span>Access to personal data is granted by role, on the principle of least privilege, and only to the extent required for the task being performed.</p>
+<p class="cl"><span class="cn">5.2</span>Each user has an individual account. Shared accounts are not permitted.</p>
+<p class="cl"><span class="cn">5.3</span>Users may sign in using passkeys, which rely on the device&#39;s biometric or PIN verification and are resistant to phishing. Sensitive actions require additional verification by passkey, password or one-time code.</p>
+<p class="cl"><span class="cn">5.4</span>Sessions end automatically after a period of inactivity.</p>
+<p class="cl"><span class="cn">5.5</span>Access by personnel of clinics, pharmacies and laboratories is limited to the patients and records relevant to their work and to the consents given by the patient.</p>
+<p class="cl"><span class="cn">5.6</span>Access is reviewed periodically and is revoked promptly when it is no longer required.</p>
+<h2 id="audit-and-monitoring"><span class="n">6</span>Audit and Monitoring</h2>
+<p class="cl"><span class="cn">6.1</span>Every access to a patient&#39;s record is recorded in a tamper-evident log, identifying the person, time and purpose. The patient can view this log in the Dhara application.</p>
+<p class="cl"><span class="cn">6.2</span>Emergency access to a record is recorded and identified as such, and is reviewed.</p>
+<p class="cl"><span class="cn">6.3</span>Security and system logs are retained in India for the periods required by applicable law and the directions of the Indian Computer Emergency Response Team (&quot;<strong>CERT-In</strong>&quot;).</p>
+<p class="cl"><span class="cn">6.4</span>System clocks are synchronised to a reliable time source.</p>
+<p class="cl"><span class="cn">6.5</span>Systems are monitored for availability, errors and anomalous activity.</p>
+<h2 id="application-security"><span class="n">7</span>Application Security</h2>
+<p class="cl"><span class="cn">7.1</span>Dhara is designed so that each partner and each user sees only the data permitted to it, and every request to the system is checked against the requesting user&#39;s role and the patient&#39;s consent.</p>
+<p class="cl"><span class="cn">7.2</span>Changes to Dhara are reviewed and tested before release.</p>
+<p class="cl"><span class="cn">7.3</span>Software dependencies are maintained and updated to address known vulnerabilities.</p>
+<h2 id="resilience"><span class="n">8</span>Resilience</h2>
+<p class="cl"><span class="cn">8.1</span>Data is backed up regularly, and backups are stored in India and protected to the same standard as live data.</p>
+<p class="cl"><span class="cn">8.2</span>Recovery procedures are documented and tested.</p>
+<p class="cl"><span class="cn">8.3</span>The Dhara application retains a copy of key parts of a patient&#39;s record on the patient&#39;s device for use during interruptions to network connectivity.</p>
+<h2 id="service-providers"><span class="n">9</span>Service Providers</h2>
+<p class="cl"><span class="cn">9.1</span>Service providers that process personal data on behalf of AyuVinc are engaged under written contracts that require them to protect personal data to a standard no lower than that set out in this Statement and the Privacy Policy, to process it only on AyuVinc&#39;s instructions, and to delete it on completion of the service.</p>
+<h2 id="incident-response"><span class="n">10</span>Incident Response</h2>
+<p class="cl"><span class="cn">10.1</span>AyuVinc maintains an incident-response procedure covering detection, containment, investigation, notification and recovery, with assigned roles.</p>
+<p class="cl"><span class="cn">10.2</span>In the event of a personal data breach, AyuVinc notifies affected persons, the Data Protection Board of India and affected partners in accordance with the Privacy Policy and applicable law, and reports cyber security incidents to CERT-In within the period required by its directions.</p>
+<h2 id="responsible-disclosure"><span class="n">11</span>Responsible Disclosure</h2>
+<p class="cl"><span class="cn">11.1</span>AyuVinc welcomes reports of suspected security vulnerabilities in Dhara or <a href="http://www.ayuvinc.com">www.ayuvinc.com</a>. Reports should be sent to <strong><a href="mailto:compliance@ayuvinc.com">compliance@ayuvinc.com</a></strong> with sufficient detail to reproduce the issue.</p>
+<p class="cl"><span class="cn">11.2</span>Persons reporting in good faith are requested not to access, modify or retain data belonging to others, not to degrade the availability of the service, and not to disclose the vulnerability publicly until AyuVinc has had a reasonable opportunity to address it. AyuVinc acknowledges reports and keeps the reporter informed of progress.</p>
+<h2 id="limitation"><span class="n">12</span>Limitation</h2>
+<p class="cl"><span class="cn">12.1</span>While AyuVinc applies the measures described in this Statement, no system can be guaranteed to be completely secure. This Statement describes AyuVinc&#39;s practices and does not constitute a warranty.</p>
+<h2 id="amendment"><span class="n">13</span>Amendment</h2>
+<p class="cl"><span class="cn">13.1</span>AyuVinc reserves the right to amend this Statement at any time without prior notice. The version number and effective date stated at the head of this Statement identify the version in force.</p>
+<h2 id="contact"><span class="n">14</span>Contact</h2>
+<p>Security reports: <a href="mailto:compliance@ayuvinc.com">compliance@ayuvinc.com</a><br>Grievance Officer: Aditya Kaushal · <a href="mailto:grievance@ayuvinc.com">grievance@ayuvinc.com</a><br>AyuVinc Healthcare Systems Private Limited, SCO 305, 2nd Floor, Sector 38-D, Chandigarh 160036, India</p>
+<div class="end">© 2026 AyuVinc Healthcare Systems Private Limited. All rights reserved. Version 1.0, effective 14 January 2027. <a href="/legal/pdf/AyuVinc-Information-Security-Statement-v1.0.pdf" download>Download this document as PDF</a>.</div></article></div><footer><div class="in"><div>© 2026 AyuVinc Healthcare Systems Private Limited. All rights reserved.<br>CIN U62013CH2026PTC047021 · SCO 305, 2nd Floor, Sector 38-D, Chandigarh 160036, India</div><div><a href="/">Home</a><a href="/legal/">Legal</a><a href="mailto:grievance@ayuvinc.com">grievance@ayuvinc.com</a></div></div></footer></body></html>
