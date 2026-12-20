@@ -1,46 +1,14 @@
-/* AyuVinc PWA service worker */
-const CACHE = 'ayuvinc-v1';
-const CORE = [
-  '/',
-  '/index.html',
-  '/manifest.webmanifest',
-  '/favicon-32.png',
-  '/images/icon-192.png',
-  '/images/icon-512.png'
-];
-
-self.addEventListener('install', (e) => {
-  e.waitUntil(
-    caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting())
-  );
-});
-
+/* AyuVinc service worker: retired (site v2, Dec 2026).
+   Earlier visitors have the v1 worker, which served a cached copy of the old home page.
+   This version clears every cache, unregisters itself and reloads open tabs from the network.
+   The new pages do not register a service worker. */
+self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => {
-  e.waitUntil(
-    caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim())
-  );
-});
-
-self.addEventListener('fetch', (e) => {
-  const req = e.request;
-  if (req.method !== 'GET') return;
-
-  // Network-first for page navigations so content stays fresh; fall back to cache offline.
-  if (req.mode === 'navigate') {
-    e.respondWith(
-      fetch(req)
-        .then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put('/', copy));
-          return res;
-        })
-        .catch(() => caches.match('/'))
-    );
-    return;
-  }
-
-  // Cache-first for static assets.
-  e.respondWith(caches.match(req).then((res) => res || fetch(req)));
+  e.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys.map((k) => caches.delete(k)));
+    await self.registration.unregister();
+    const tabs = await self.clients.matchAll({ type: 'window' });
+    tabs.forEach((c) => c.navigate(c.url));
+  })());
 });
