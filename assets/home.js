@@ -3,7 +3,7 @@ const html=document.documentElement;
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* city map: sticky picture, steps scroll past. Works without GSAP; with reduced motion it switches states without animating. */
 {const mc=document.querySelector('.mapch'),ms=[...mc.querySelectorAll('.mstep')],svg=mc.querySelector('svg.map');
- if(matchMedia('(max-width:860px)').matches)svg.setAttribute('viewBox','160 190 380 320');
+ if(matchMedia('(max-width:860px)').matches)svg.setAttribute('viewBox','89 203 471 469');
  mc.classList.add('js-map');
  const set=i=>{ms.forEach((m,k)=>{m.classList.toggle('on',k===i);mc.classList.toggle('s'+k,k<=i)})};set(0);
  const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)set(ms.indexOf(e.target))},{rootMargin:'-45% 0px -45% 0px'});ms.forEach(m=>io.observe(m));
