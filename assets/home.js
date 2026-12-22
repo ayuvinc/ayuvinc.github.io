@@ -58,3 +58,6 @@ gsap.fromTo('.street img',{scale:1.15},{scale:1,ease:'none',scrollTrigger:{trigg
 addEventListener('load',()=>ScrollTrigger.refresh());
 }
 }
+
+/* vision film: the button starts it; nothing loads before that */
+{const v=document.getElementById('filmv'),b=document.getElementById('filmb');if(v&&b){v.controls=false;b.hidden=false;b.addEventListener('click',()=>{v.controls=true;b.hidden=true;v.focus();const p=v.play();if(p)p.catch(()=>{});});v.addEventListener('play',()=>{v.controls=true;b.hidden=true});}}
